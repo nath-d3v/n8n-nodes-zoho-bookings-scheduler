@@ -1,0 +1,36 @@
+{
+  "name": "n8n-nodes-zoho-bookings-scheduler",
+  "version": "0.2.1",
+  "description": "Manage Zoho Bookings workspaces, services, staff, availability, and appointments in n8n",
+  "license": "MIT",
+  "author": {"name": "Nathaniel Pisco", "email": "220289828+nath-d3v@users.noreply.github.com"},
+  "homepage": "https://github.com/nath-d3v/n8n-nodes-zoho-bookings-scheduler#readme",
+  "keywords": [
+    "n8n-community-node-package",
+    "zoho",
+    "zoho-bookings",
+    "scheduling"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nath-d3v/n8n-nodes-zoho-bookings-scheduler.git"
+  },
+  "files": ["dist", "examples"],
+  "scripts": {
+    "build": "n8n-node build",
+    "lint": "n8n-node lint",
+    "dev": "n8n-node dev",
+    "test": "node --test test/*.test.cjs",
+    "prepack": "npm run build"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/ZohoBookingsSchedulerOAuth2Api.credentials.js"
+    ],
+    "nodes": ["dist/nodes/ZohoBookingsScheduler/ZohoBookingsScheduler.node.js"]
+  },
+  "devDependencies": { "@n8n/node-cli": "0.56.1", "typescript": "~5.9.3" },
+  "peerDependencies": { "n8n-workflow": "*" }
+}

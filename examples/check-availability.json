@@ -1,0 +1,50 @@
+{
+  "name": "Zoho Bookings – Check staff availability",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "f3340316-68a4-4fbd-b55b-4bd2e2185b54",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "appointment",
+        "operation": "getAvailability",
+        "serviceId": "100000000000001",
+        "staffId": "100000000000002",
+        "date": "2027-01-15"
+      },
+      "id": "d271ef6d-ed70-4571-8a4a-6cb3bb26ba35",
+      "name": "Zoho Bookings",
+      "type": "n8n-nodes-zoho-bookings-scheduler.zohoBookingsScheduler",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Zoho Bookings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
