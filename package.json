@@ -4,8 +4,8 @@
   "description": "Manage Zoho Bookings workspaces, services, staff, availability, and appointments in n8n",
   "license": "MIT",
   "author": {
-    "name": "Nathaniel Pisco",
-    "email": "220289828+nath-d3v@users.noreply.github.com"
+    "name": "Nat Pisco",
+    "email": "nath0.d3v@gmail.com"
   },
   "homepage": "https://github.com/nath-d3v/n8n-nodes-zoho-bookings-scheduler#readme",
   "keywords": [
