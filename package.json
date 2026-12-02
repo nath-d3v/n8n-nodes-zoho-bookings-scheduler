@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-zoho-bookings-scheduler",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Manage Zoho Bookings workspaces, services, staff, availability, and appointments in n8n",
   "license": "MIT",
   "author": {
